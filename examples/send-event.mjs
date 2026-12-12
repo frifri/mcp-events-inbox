@@ -10,6 +10,7 @@ const event = {
   name: 'monitor.change_detected',
   timestamp: new Date().toISOString(),
   data: { url: 'https://example.com/pricing', before: '$29', after: '$39' },
+  cursor: null,
 };
 
 // Sign the same JSON string that fetch sends.
